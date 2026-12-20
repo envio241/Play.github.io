@@ -4,11 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#17130d">
 
-<title>Vldey.co - Video</title>
-<meta name="description" content="Temukan dan tonton koleksi video di Vldey.">
+<title>VLDEY.CO | Vintage Premium Media</title>
+<meta name="description" content="Vldey.co - Discover premium video entertainment.">
 <meta name="robots" content="index, follow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -17,88 +21,155 @@
   box-sizing: border-box;
 }
 
+:root {
+  --gold: #c9a45c;
+  --cream: #f3ead8;
+  --dark: #17130d;
+  --brown: #302519;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background: #fff;
-  color: #111827;
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
 }
 
 header {
-  min-height: 85px;
+  background: var(--dark);
+  color: var(--cream);
+  min-height: 105px;
+  padding: 15px 5%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 14px 4%;
-  border-bottom: 1px solid #e5e7eb;
+  border-bottom: 3px solid var(--gold);
 }
 
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  font-size: 26px;
-  font-weight: bold;
+  gap: 15px;
 }
 
 .logo-icon {
-  width: 52px;
-  height: 52px;
-  background: #111827;
-  color: white;
-  border-radius: 13px;
+  width: 65px;
+  height: 65px;
   display: flex;
   align-items: center;
   justify-content: center;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 44px;
+  font-weight: 700;
 }
 
-.logo span {
-  color: #3985e9;
+.logo-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 39px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.logo-name span {
+  color: var(--gold);
+}
+
+.logo small {
+  display: block;
+  color: #c5b99f;
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-top: 2px;
 }
 
 .upload {
-  background: #111827;
-  color: white;
-  border: none;
-  padding: 14px 23px;
-  border-radius: 25px;
-  font-size: 16px;
-  font-weight: bold;
-  opacity: .65;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  background: transparent;
+  padding: 13px 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
   cursor: not-allowed;
+  opacity: .7;
 }
 
 .container {
-  max-width: 1100px;
+  width: 100%;
+  max-width: 1250px;
   margin: auto;
-  padding: 25px 4%;
+  padding: 35px 4%;
 }
 
-.advertise {
+.section-title {
   text-align: center;
-  color: #64748b;
-  font-size: 14px;
   margin-bottom: 25px;
 }
 
-/* TEMPAT IKLAN BANNER RESMI */
+.section-title h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(34px, 5vw, 52px);
+  letter-spacing: 3px;
+}
+
+.section-title p {
+  color: #89764f;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+.line {
+  width: 90px;
+  height: 2px;
+  background: var(--gold);
+  margin: 15px auto;
+}
+
+/* ADVERTISEMENT */
+
+.advertise {
+  text-align: center;
+  color: #89764f;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
 .ad-slot {
   width: 100%;
-  min-height: 0;
-  margin: 0 auto 25px;
+  min-height: 100px;
+  margin: 0 auto 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  border: 1px dashed #c9a45c;
+  background: rgba(255,255,255,.4);
+  color: #89764f;
+  font-size: 12px;
+  letter-spacing: 2px;
 }
+
+/* VIDEO */
 
 .video-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
+  gap: 30px;
 }
 
 .video-card {
+  background: #fffaf0;
   overflow: hidden;
-  border-radius: 22px;
-  background: white;
-  box-shadow: 0 5px 25px rgba(0,0,0,.10);
+  border: 1px solid #d8c69e;
+  box-shadow: 0 10px 30px rgba(45,32,12,.13);
+  transition: transform .3s, box-shadow .3s;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(45,32,12,.2);
 }
 
 .thumbnail {
@@ -107,8 +178,7 @@ header {
   display: block;
   position: relative;
   overflow: hidden;
-  background: #111;
-  text-decoration: none;
+  background: #17130d;
 }
 
 .thumbnail img {
@@ -116,11 +186,11 @@ header {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform .3s;
+  transition: transform .5s;
 }
 
 .thumbnail:hover img {
-  transform: scale(1.035);
+  transform: scale(1.04);
 }
 
 .play-button {
@@ -130,86 +200,118 @@ header {
   transform: translate(-50%,-50%);
   width: 85px;
   height: 85px;
-  background: rgba(255,255,255,.94);
   border-radius: 50%;
+  background: rgba(201,164,92,.95);
+  color: #17130d;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 36px;
-  color: #111;
+  font-size: 34px;
   padding-left: 5px;
+  border: 3px solid #fff2d2;
 }
 
 .video-info {
-  padding: 16px;
+  padding: 22px;
 }
 
 .video-info h3 {
-  font-size: 18px;
-  margin-bottom: 14px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  margin-bottom: 18px;
+  color: #302519;
 }
 
-.watch {
-  display: block;
-  text-align: center;
-  background: #111827;
-  color: white;
-  padding: 15px;
-  border-radius: 12px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
+.watch,
 .shopee {
   display: block;
   text-align: center;
-  margin-top: 11px;
-  background: #ee4d2d;
-  color: white;
-  padding: 13px;
-  border-radius: 12px;
+  padding: 16px;
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.watch {
+  background: #21190f;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.watch:hover {
+  background: var(--gold);
+  color: #17130d;
+}
+
+.shopee {
+  margin-top: 12px;
+  background: #a63e27;
+  color: white;
+}
+
+.shopee:hover {
+  background: #7e2b1c;
 }
 
 footer {
+  margin-top: 35px;
+  padding: 35px 15px;
+  background: var(--dark);
+  border-top: 3px solid var(--gold);
+  color: #c9b995;
   text-align: center;
-  color: #64748b;
   font-size: 12px;
-  padding: 30px 15px;
+  letter-spacing: 1px;
+}
+
+footer strong {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  display: block;
+  margin-bottom: 10px;
 }
 
 @media(max-width:600px) {
   header {
-    min-height: 75px;
-  }
-
-  .logo {
-    font-size: 22px;
+    min-height: 80px;
+    padding: 12px 4%;
   }
 
   .logo-icon {
-    width: 45px;
-    height: 45px;
+    width: 48px;
+    height: 48px;
+    font-size: 32px;
+  }
+
+  .logo-name {
+    font-size: 27px;
+  }
+
+  .logo small {
+    font-size: 8px;
+    letter-spacing: 2px;
   }
 
   .upload {
-    padding: 12px 17px;
+    padding: 10px 13px;
+    font-size: 11px;
   }
 
   .container {
-    padding: 20px 4%;
+    padding: 25px 4%;
   }
 
   .video-list {
     grid-template-columns: 1fr;
-    gap: 22px;
+    gap: 25px;
   }
 
   .play-button {
-    width: 75px;
-    height: 75px;
-    font-size: 32px;
+    width: 70px;
+    height: 70px;
+    font-size: 29px;
   }
 }
 </style>
@@ -220,23 +322,31 @@ footer {
 <header>
   <div class="logo">
     <div class="logo-icon">V</div>
-    <div>vldey<span>.co</span></div>
+    <div>
+      <div class="logo-name">VLDEY<span>.CO</span></div>
+      <small>PREMIUM MEDIA COMPANY</small>
+    </div>
   </div>
 
   <button class="upload" type="button" disabled>
-    Upload
+    UPLOAD
   </button>
 </header>
 
 <main class="container">
 
-  <div class="advertise">Advertise</div>
+  <div class="section-title">
+    <h1>Vintage Collection</h1>
+    <div class="line"></div>
+    <p>PREMIUM VIDEO EXPERIENCE</p>
+  </div>
 
-  <!-- SLOT BANNER
-       Pasang kode banner resmi Monetag di sini
-       jika tersedia di dashboard Monetag. -->
+  <div class="advertise">ADVERTISEMENT</div>
 
-  <div class="ad-slot" aria-label="Area iklan"></div>
+  <!-- PASANG KODE BANNER RESMI DI SINI -->
+  <div class="ad-slot" aria-label="Area iklan">
+    ADVERTISEMENT SPACE
+  </div>
 
   <section class="video-list">
 
@@ -246,11 +356,11 @@ footer {
          href="https://cdn.phototourl.com/anon/2026-12-16-08e7b0cb-4f71-4683-b534-3b128a63ab90.jpg"
          target="_blank"
          rel="noopener noreferrer"
-         aria-label="Tonton video">
+         aria-label="Lihat thumbnail">
 
         <img
           src="https://cdn.phototourl.com/anon/2026-12-10-d2f12c72-5ef4-499b-a2c3-e712ee3a0500.jpg"
-          alt="Thumbnail video"
+          alt="Video thumbnail"
           loading="eager">
 
         <div class="play-button">▶</div>
@@ -258,13 +368,13 @@ footer {
 
       <div class="video-info">
 
-        <h3> </h3>
+        <h3>Featured Collection</h3>
 
         <a class="watch"
            href="https://videotourl.com/videos/1793864882585-b158a514-2fe3-42cd-9212-bda99e43f17e.mp4"
            target="_blank"
            rel="noopener noreferrer">
-          𝘤𝘰𝘯𝘵𝘪𝘯𝘶𝘦 𝘸𝘢𝘵𝘤𝘩𝘪𝘯𝘨
+          CONTINUE WATCHING
         </a>
 
         <a class="shopee"
@@ -281,6 +391,9 @@ footer {
 </main>
 
 <footer>
+  <strong>VLDEY.CO</strong>
+  PREMIUM MEDIA COMPANY
+  <br><br>
   © 2026 Vldey.co - All Rights Reserved
 </footer>
 
@@ -303,7 +416,6 @@ _Hasync.push(['Histats.track_hits', '']);
   hs.type = 'text/javascript';
   hs.async = true;
   hs.src = 'https://s10.histats.com/js15_as.js';
-
   document.head.appendChild(hs);
 })();
 </script>
@@ -326,7 +438,16 @@ _Hasync.push(['Histats.track_hits', '']);
   document.body.appendChild(s);
 })();
 </script>
-<script>(function(s){s.dataset.zone='12456365',s.src='https://dd133.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+<script>
+(function(s) {
+  s.dataset.zone = '12456365';
+  s.src = 'https://dd133.com/vignette.min.js';
+  s.async = true;
+})(document.body.appendChild(
+  document.createElement('script')
+));
+</script>
 
 </body>
 </html>
